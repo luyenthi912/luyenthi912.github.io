@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_og/
 
-Sitemap: https://TEN-MIEN-CUA-CO/sitemap.xml
+Sitemap: https://luyenthi912.github.io/sitemap.xml
