@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_og/
 
-Sitemap: https://luyenthi912.github.io/sitemap.xml
+Sitemap: https://dgnlhcm.ketnoitrithuchsa.com/sitemap.xml
